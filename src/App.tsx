@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import "./index.css";
 import { menuData, type Item } from "./menu";
-import { IMAGE_DIMENSIONS } from "./imageDimensions";
+import { IMAGE_DIMENSIONS } from "virtual:image-dimensions";
 import { slugifyCategory } from "./utils/slugify";
 import CategoryNav from "./components/CategoryNav";
 import CategoryHeader from "./components/CategoryHeader";
