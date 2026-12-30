@@ -14,76 +14,6 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 280
-            },
-            {
-              "size": "1.5 porsiyon",
-              "price": 420
-            }
-          ]
-        },
-        {
-          "name": "Lahmacun",
-          "image": "pideler_lahmacun.webp",
-          "sizes": [
-            {
-              "size": "1 adet",
-              "price": 160
-            },
-            {
-              "size": "2 adet",
-              "price": 320
-            }
-          ]
-        },
-        {
-          "name": "Kuşbaşılı",
-          "image": "pideler_kusbasili.webp",
-          "sizes": [
-            {
-              "size": "1 porsiyon",
-              "price": 320
-            },
-            {
-              "size": "1.5 porsiyon",
-              "price": 480
-            }
-          ]
-        },
-        {
-          "name": "Kuşbaşılı Yumurtalı",
-          "image": "pideler_kusbasili_yumurtali.webp",
-          "sizes": [
-            {
-              "size": "1 porsiyon",
-              "price": 340
-            },
-            {
-              "size": "1.5 porsiyon",
-              "price": 510
-            }
-          ]
-        },
-        {
-          "name": "Kuşbaşılı Kaşarlı",
-          "image": "pideler_kusbasili_kasarli.webp",
-          "sizes": [
-            {
-              "size": "1 porsiyon",
-              "price": 370
-            },
-            {
-              "size": "1.5 porsiyon",
-              "price": 555
-            }
-          ]
-        },
-        {
-          "name": "Kıymalı Yumurtalı",
-          "image": "pideler_kiymali_yumurtali.webp",
-          "sizes": [
-            {
-              "size": "1 porsiyon",
               "price": 300
             },
             {
@@ -93,49 +23,35 @@
           ]
         },
         {
-          "name": "Karışık",
-          "image": "pideler_karisik.webp",
+          "name": "Lahmacun",
+          "image": "pideler_lahmacun.webp",
           "sizes": [
             {
-              "size": "1 porsiyon",
-              "price": 340
+              "size": "1 adet",
+              "price": 180
             },
             {
-              "size": "1.5 porsiyon",
-              "price": 510
+              "size": "2 adet",
+              "price": 360
             }
           ]
         },
         {
-          "name": "Kıyma Kaşar Yumurta",
-          "image": "pideler_kiyma_kasar_yumurta.webp",
+          "name": "Kuşbaşılı",
+          "image": "pideler_kusbasili.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 320
+              "price": 360
             },
             {
               "size": "1.5 porsiyon",
-              "price": 480
+              "price": 540
             }
           ]
         },
         {
-          "name": "Kıyma Kaşar",
-          "image": "pideler_kiyma_kasar.webp",
-          "sizes": [
-            {
-              "size": "1 porsiyon",
-              "price": 320
-            },
-            {
-              "size": "1.5 porsiyon",
-              "price": 465
-            }
-          ]
-        },
-        {
-          "name": "Kuşbaşı Kaşar Yumurta",
+          "name": "Kuşbaşılı Yumurtalı",
           "image": "pideler_kusbasili_yumurtali.webp",
           "sizes": [
             {
@@ -149,16 +65,100 @@
           ]
         },
         {
+          "name": "Kuşbaşılı Kaşarlı",
+          "image": "pideler_kusbasili_kasarli.webp",
+          "sizes": [
+            {
+              "size": "1 porsiyon",
+              "price": 400
+            },
+            {
+              "size": "1.5 porsiyon",
+              "price": 600
+            }
+          ]
+        },
+        {
+          "name": "Kıymalı Yumurtalı",
+          "image": "pideler_kiymali_yumurtali.webp",
+          "sizes": [
+            {
+              "size": "1 porsiyon",
+              "price": 320
+            },
+            {
+              "size": "1.5 porsiyon",
+              "price": 480
+            }
+          ]
+        },
+        {
+          "name": "Karışık",
+          "image": "pideler_karisik.webp",
+          "sizes": [
+            {
+              "size": "1 porsiyon",
+              "price": 370
+            },
+            {
+              "size": "1.5 porsiyon",
+              "price": 555
+            }
+          ]
+        },
+        {
+          "name": "Kıyma Kaşar Yumurta",
+          "image": "pideler_kiyma_kasar_yumurta.webp",
+          "sizes": [
+            {
+              "size": "1 porsiyon",
+              "price": 360
+            },
+            {
+              "size": "1.5 porsiyon",
+              "price": 540
+            }
+          ]
+        },
+        {
+          "name": "Kıyma Kaşar",
+          "image": "pideler_kiyma_kasar.webp",
+          "sizes": [
+            {
+              "size": "1 porsiyon",
+              "price": 340
+            },
+            {
+              "size": "1.5 porsiyon",
+              "price": 510
+            }
+          ]
+        },
+        {
+          "name": "Kuşbaşı Kaşar Yumurta",
+          "image": "pideler_kusbasili_yumurtali.webp",
+          "sizes": [
+            {
+              "size": "1 porsiyon",
+              "price": 420
+            },
+            {
+              "size": "1.5 porsiyon",
+              "price": 630
+            }
+          ]
+        },
+        {
           "name": "Kaşarlı",
           "image": "pideler_kasarli.webp",
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 280
+              "price": 300
             },
             {
               "size": "1.5 porsiyon",
-              "price": 420
+              "price": 450
             }
           ]
         },
@@ -168,11 +168,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 300
+              "price": 320
             },
             {
               "size": "1.5 porsiyon",
-              "price": 450
+              "price": 480
             }
           ]
         }
@@ -187,15 +187,15 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 340
+              "price": 380
             },
             {
               "size": "1.5 porsiyon",
-              "price": 510
+              "price": 570
             },
             {
               "size": "0.5 porsiyon",
-              "price": 170
+              "price": 190
             }
           ]
         },
@@ -205,15 +205,15 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 280
+              "price": 300
             },
             {
               "size": "1.5 porsiyon",
-              "price": 420
+              "price": 450
             },
             {
               "size": "0.5 porsiyon",
-              "price": 140
+              "price": 150
             }
           ]
         },
@@ -223,15 +223,15 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 290
+              "price": 320
             },
             {
               "size": "1.5 porsiyon",
-              "price": 435
+              "price": 480
             },
             {
               "size": "0.5 porsiyon",
-              "price": 145
+              "price": 160
             }
           ]
         },
@@ -241,11 +241,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 370
+              "price": 430
             },
             {
               "size": "1.5 porsiyon",
-              "price": 555
+              "price": 645
             }
           ]
         },
@@ -255,11 +255,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 450
+              "price": 500
             },
             {
               "size": "1.5 porsiyon",
-              "price": 650
+              "price": 750
             }
           ]
         },
@@ -269,11 +269,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 320
+              "price": 350
             },
             {
               "size": "1.5 porsiyon",
-              "price": 480
+              "price": 525
             }
           ]
         },
@@ -283,11 +283,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 380
+              "price": 400
             },
             {
               "size": "1.5 porsiyon",
-              "price": 570
+              "price": 600
             }
           ]
         },
@@ -297,15 +297,15 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 470
+              "price": 600
             },
             {
               "size": "1.5 porsiyon",
-              "price": 705
+              "price": 900
             },
             {
               "size": "0.5 porsiyon",
-              "price": 235
+              "price": 300
             }
           ]
         },
@@ -315,15 +315,15 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 390
+              "price": 500
             },
             {
               "size": "1.5 porsiyon",
-              "price": 585
+              "price": 750
             },
             {
               "size": "0.5 porsiyon",
-              "price": 195
+              "price": 250
             }
           ]
         },
@@ -333,11 +333,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 420
+              "price": 450
             },
             {
               "size": "1.5 porsiyon",
-              "price": 630
+              "price": 675
             }
           ]
         },
@@ -347,11 +347,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 455
+              "price": 500
             },
             {
               "size": "Et Ciğer Çeşit",
-              "price": 885
+              "price": 1050
             }
           ]
         }
@@ -366,11 +366,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 100
+              "price": 150
             },
             {
               "size": "0.5 porsiyon",
-              "price": 60
+              "price": 80
             }
           ]
         },
@@ -380,11 +380,11 @@
           "sizes": [
             {
               "size": "1 porsiyon",
-              "price": 100
+              "price": 150
             },
             {
               "size": "0.5 porsiyon",
-              "price": 60
+              "price": 80
             }
           ]
         }
@@ -399,7 +399,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 20
+              "price": 30
             }
           ]
         },
@@ -409,7 +409,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 30
+              "price": 50
             }
           ]
         },
@@ -419,7 +419,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 40
+              "price": 60
             }
           ]
         },
@@ -429,7 +429,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 40
+              "price": 50
             }
           ]
         },
@@ -439,7 +439,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 60
+              "price": 80
             }
           ]
         },
@@ -449,7 +449,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 80
+              "price": 100
             }
           ]
         },
@@ -459,7 +459,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 80
+              "price": 100
             }
           ]
         },
@@ -469,7 +469,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 80
+              "price": 100
             }
           ]
         },
@@ -479,7 +479,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 80
+              "price": 100
             }
           ]
         },
@@ -489,7 +489,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 80
+              "price": 100
             }
           ]
         },
@@ -499,7 +499,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 80
+              "price": 100
             }
           ]
         },
@@ -509,7 +509,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 80
+              "price": 100
             }
           ]
         },
@@ -519,7 +519,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 80
+              "price": 100
             }
           ]
         },
@@ -529,7 +529,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 60
+              "price": 80
             }
           ]
         },
@@ -539,7 +539,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 60
+              "price": 80
             }
           ]
         },
@@ -549,7 +549,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 120
             }
           ]
         },
@@ -559,7 +559,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 120
+              "price": 150
             }
           ]
         },
@@ -569,7 +569,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 120
             }
           ]
         },
@@ -579,7 +579,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 120
+              "price": 150
             }
           ]
         },
@@ -589,7 +589,7 @@
           "sizes": [
             {
               "size": "Küçük Boy",
-              "price": 20
+              "price": 40
             }
           ]
         },
@@ -599,7 +599,7 @@
           "sizes": [
             {
               "size": "Büyük Boy",
-              "price": 30
+              "price": 50
             }
           ]
         },
@@ -609,7 +609,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 120
             }
           ]
         },
@@ -619,7 +619,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 120
+              "price": 150
             }
           ]
         },
@@ -629,7 +629,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 120
             }
           ]
         },
@@ -639,7 +639,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 120
+              "price": 150
             }
           ]
         },
@@ -649,7 +649,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 120
             }
           ]
         },
@@ -659,7 +659,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 120
             }
           ]
         },
@@ -669,7 +669,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 60
+              "price": 80
             }
           ]
         },
@@ -679,7 +679,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 60
+              "price": 80
             }
           ]
         }
@@ -694,7 +694,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 150
             }
           ]
         },
@@ -704,7 +704,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 150
             }
           ]
         },
@@ -714,7 +714,7 @@
           "sizes": [
             {
               "size": "1 adet",
-              "price": 100
+              "price": 150
             }
           ]
         }
@@ -729,7 +729,7 @@
           "sizes": [
             {
               "size": "1 adet, Hazır",
-              "price": 40
+              "price": 50
             }
           ]
         },
@@ -739,11 +739,11 @@
           "sizes": [
             {
               "size": "1 adet, Hazır",
-              "price": 40
+              "price": 50
             },
             {
               "size": "1 adet, Yedoy",
-              "price": 45
+              "price": 60
             }
           ]
         }
